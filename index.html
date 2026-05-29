@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Blog</h2>
+
+<input id="post"placeholder="Write post">
+<button onclick="add()">post</button> 
+
+<div id="list"></div>
+
+<script>
+function add(){
+  let p = document.getElementById("post").value;
+  document.getElementById("list").innerHTML += "<p>" + p + "</p>";
+
+}
+</script>
+
+</body>
+</html>  
+  
+
